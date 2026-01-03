@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      box-sizing: border-box;
+      margin: 0px;
+      padding: 0px;
+    }
+    .gallery{
+      width: 80vw;
+      height: 95vh;
+      margin: auto;
+      margin-top: 20px;
+      display: flex;
+      /* border: 1px solid black; */
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .picture-container{
+      display: flex;
+      height: 95vh;
+      width: 80vw;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+      overflow-y: auto;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 2rem;
+    }
+    input{
+      width: 40vw;
+      height: 4vh;
+      border-radius: 0.3rem;
+      padding-left: 1rem;
+      box-sizing: border-box;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+    }
+
+    button{
+      width: 8vw;
+      height: 4vh;
+      border-radius: 0.3rem;
+      cursor: pointer;
+      background-color: rgb(74, 74, 214);
+      color: white;
+      border: none;
+    }
+
+    .add-picture{
+      display: flex;
+      gap: 1rem;
+      /* border: 1px solid black; */
+      margin: 1rem;
+      
+    }
+    img{
+      height: 100%;
+      width: 100%;
+    }
+    .picture-container > .box{
+      border: 1px solid black;
+      width: 30%;
+      height: 50%;
+      background-image: url("../Resources/pexels-scottwebb-213727.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <div class="add-picture">
+      <input type="file" placeholder="enter the picture link here">
+      <button>Add</button>
+    </div>
+    <div class="picture-container">
+      <div class="box">
+        
+      </div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+  
+    </div>
+  </div>
+<script src="../JS/dom.js"></script>
+</body>
+</html>

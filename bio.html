@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Bio</title>
+</head>
+<body itemscope itemtype="https://schema.org/Person">
+
+    <!-- Name -->
+    <section id="name">
+        <h1 itemprop="name">Damini Singh</h1>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About</h2>
+        <p itemprop="description">
+            I am Damini Singh, a final year student at 
+            <span itemprop="alumniOf">Sagar Institute of Science Technology and Engineering-Ratibad</span>. 
+            I am working at <span itemprop="worksFor">The Stackmentalist</span> as a trainee.
+        </p>
+    </section>
+
+    <!-- Academics -->
+    <section id="academics">
+        <h2>Academics</h2>
+        <table border="1">
+            <tr>
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Year of Passing</th>
+                <th>Percentage/CGPA</th>
+            </tr>
+            <tr>
+                <td>B.Tech</td>
+                <td itemprop="alumniOf">Sagar Institute of Science Technology and Engineering-Ratibad</td>
+                <td>2025</td>
+                <td><strong>7.61</strong> (till 6th sem)</td>
+            </tr>
+            <tr>
+                <td>12<sup>th</sup></td>
+                <td itemprop="alumniOf">Campion School, Bhopal</td>
+                <td>2022</td>
+                <td><strong>78.2%</strong></td>
+            </tr>
+            <tr>
+                <td>10<sup>th</sup></td>
+                <td itemprop="alumniOf">Campion School, Bhopal</td>
+                <td>2020</td>
+                <td><strong>78.2%</strong></td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ol>
+            <li itemprop="knowsAbout">HTML</li>
+            <li itemprop="knowsAbout">CSS</li>
+            <li itemprop="knowsAbout">JavaScript</li>
+            <li itemprop="knowsAbout">MERN</li>
+            <li itemprop="knowsAbout">CPP</li>
+            <li itemprop="knowsAbout">Python</li>
+        </ol>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" itemscope itemtype="https://schema.org/CreativeWork">
+        <h2 itemprop="name">Projects</h2>
+        <p itemprop="name"><em>XTrack: A personal finance management system</em></p>
+        <details>
+            <summary>Click to see more</summary>
+            <p itemprop="about">Technologies used: HTML, CSS, JavaScript, MongoDB, Express.js, Node.js</p>
+            <p itemprop="description">XTrack helps users track their income, expenses, and savings.</p>
+        </details>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+        <h2>Hobbies</h2>
+        <ul>
+            <li itemprop="hasOccupation">Painting</li>
+            <li itemprop="hasOccupation">Listening to music</li>
+        </ul>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li itemprop="award">Python Programming</li>
+        </ul>
+    </section>
+
+</body>
+</html>

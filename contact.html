@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form</title>
+    <style>
+        *{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .container{
+            width: 50%;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <div class="container">
+             <form action="">
+                <h1>Help us improve</h1>
+                <fieldset id="about">
+                    <legend>Something about yourself</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" name="f-name" id="name" placeholder="first name" required>
+                    <input type="text" name="m-name" id="name" placeholder="middle name">
+                    <input type="text" name="l-name" id="name" placeholder="last name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" placeholder="Enter you email">
+                    <label for="phone">Phone no: </label>
+                    <input type="number" min="10" max="10" id="phone" placeholder="Phone no.">
+                </fieldset>
+                <fieldset id="review">
+                    <legend>Product Review</legend>
+                    <label for="product-rating">Rate the product:</label>
+                    <select id="product-rating" name="product-rating" required>
+                        <option value="">Select a rating</option>
+                        <option value="1">1 - Poor</option>
+                        <option value="2">2 - Fair</option>
+                        <option value="3">3 - Good</option>
+                        <option value="4">4 - Very Good</option>
+                        <option value="5">5 - Excellent</option>
+                    </select>
+
+                    <label for="comments">Additional Comments:</label>
+                    <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Write your comments here...">
+                    </textarea>
+                    <button>Send</button>
+
+             </form>
+
+        </div>
+     
+     
+    </main>
+    <script src="../JS_Assessments/contact.js"></script>
+</body>
+</html>
+

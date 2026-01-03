@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      height: 100vh;
+      width: 100vw;
+    }
+    canvas{
+      margin: 2px auto;
+      cursor: crosshair;
+    }
+  </style>
+  <link rel="stylesheet" href="../CSS/canvas.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="canvas-wrapper">
+     <div class="canvas-toolbox">
+      <div class="color-circle black"></div>
+      <div class="color-circle white"></div>
+      <div class="color-circle red"></div>
+      <div class="color-circle blue"></div>
+      <div class="color-circle yellow"></div>
+      <div class="color-circle green"></div>
+      <div class="color-circle pink"></div>
+      <div class="eraser-btn"><i class="fa-solid fa-eraser"></i></div>
+      <button class="reset-btn">Reset</button>
+     </div>
+     <canvas height="900px" width="900px" style="border: 1px solid black"id="drawingCanvas"></canvas>
+
+  </div>
+ 
+ 
+  </canvas>
+  <script src="../JS_Assessments/canvas.js"></script>
+</body>
+</html>
